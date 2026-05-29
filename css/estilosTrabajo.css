@@ -1,0 +1,43 @@
+body{
+    background-image: url(img/bg.png);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial;
+    font-size: larger;
+}
+span{
+    color: blue;
+    font-weight: bold;
+}
+#Titulo{
+    margin-left: 650px;
+    margin-right: 650px;
+    text-align: center;
+    color: blueviolet;
+    background-color: white;
+}
+p{
+    color: white;
+}
+.Lista{
+    text-align: center;
+    background-color: blueviolet;
+}
+.Tabla{
+    text-align: center;
+    background-color: blueviolet;
+}
+table, td{
+    text-align: center;
+    border: 1px solid black;
+    margin: auto;
+    padding: 10px;
+}
+img{
+    height: 300px;
+    width: 400px;
+    margin-top: 50px;
+}
+#imagen{
+    text-align: center;
+}
